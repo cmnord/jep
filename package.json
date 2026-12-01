@@ -52,7 +52,7 @@
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-dropzone": "^15.0.0",
-    "react-router": "^8.3.0",
+    "react-router": "^8.5.1",
     "recharts": "^3.7.0",
     "varlock": "^1.17.1",
     "zod": "^4.3.6"
